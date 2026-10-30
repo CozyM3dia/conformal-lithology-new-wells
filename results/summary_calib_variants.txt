@@ -1,0 +1,73 @@
+files: 24
+processed 4/24
+processed 8/24
+processed 12/24
+processed 16/24
+processed 20/24
+processed 24/24
+
+===== alpha=0.1 (nominal 0.90); cov_w = well-averaged coverage; lt80 = share of test wells below 0.8 =====
+  scheme   method n_cal  folds  cov_s  cov_w  cov_w_sd  gap_w  lt80   size  single
+   block crc_well     5     12  1.000  1.000     0.000  0.100 0.000 12.000   0.000
+   block crc_well    10     12  0.980  0.982     0.012  0.082 0.018  3.716   0.084
+   block crc_well    15     12  0.938  0.942     0.022  0.042 0.055  2.409   0.309
+   block crc_well    25     12  0.911  0.912     0.022  0.012 0.098  2.018   0.428
+   block crc_well   all     12  0.900  0.900     0.022  0.000 0.125  1.900   0.468
+   block   pooled     5     12  0.866  0.864     0.019 -0.036 0.191  1.669   0.583
+   block   pooled    10     12  0.869  0.867     0.019 -0.033 0.182  1.652   0.577
+   block   pooled    15     12  0.872  0.870     0.019 -0.030 0.170  1.662   0.569
+   block   pooled    25     12  0.874  0.872     0.019 -0.028 0.163  1.665   0.565
+   block   pooled   all     12  0.875  0.873     0.021 -0.027 0.159  1.670   0.561
+   block  wweight     5     12  1.000  1.000     0.000  0.100 0.000 12.000   0.000
+   block  wweight    10     12  0.979  0.981     0.013  0.081 0.019  3.669   0.090
+   block  wweight    15     12  0.937  0.941     0.022  0.041 0.056  2.398   0.312
+   block  wweight    25     12  0.910  0.911     0.022  0.011 0.100  2.010   0.430
+   block  wweight   all     12  0.899  0.900     0.022 -0.000 0.125  1.892   0.471
+randwell crc_well     5     12  1.000  1.000     0.000  0.100 0.000 12.000   0.000
+randwell crc_well    10     12  0.982  0.984     0.011  0.084 0.017  3.761   0.079
+randwell crc_well    15     12  0.947  0.952     0.011  0.052 0.048  2.348   0.318
+randwell crc_well    25     12  0.916  0.923     0.016  0.023 0.075  1.895   0.463
+randwell crc_well   all     12  0.905  0.912     0.017  0.012 0.092  1.779   0.508
+randwell   pooled     5     12  0.875  0.879     0.019 -0.021 0.158  1.702   0.604
+randwell   pooled    10     12  0.879  0.884     0.024 -0.016 0.134  1.600   0.599
+randwell   pooled    15     12  0.878  0.883     0.021 -0.017 0.135  1.574   0.605
+randwell   pooled    25     12  0.879  0.885     0.024 -0.015 0.127  1.575   0.601
+randwell   pooled   all     12  0.880  0.886     0.024 -0.014 0.124  1.575   0.600
+randwell  wweight     5     12  1.000  1.000     0.000  0.100 0.000 12.000   0.000
+randwell  wweight    10     12  0.981  0.983     0.011  0.083 0.017  3.710   0.085
+randwell  wweight    15     12  0.946  0.951     0.011  0.051 0.050  2.332   0.322
+randwell  wweight    25     12  0.915  0.922     0.016  0.022 0.075  1.887   0.466
+randwell  wweight   all     12  0.905  0.912     0.017  0.012 0.092  1.773   0.510
+
+===== alpha=0.05 (nominal 0.95); cov_w = well-averaged coverage; lt80 = share of test wells below 0.8 =====
+  scheme   method n_cal  folds  cov_s  cov_w  cov_w_sd  gap_w  lt80   size  single
+   block crc_well     5     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block crc_well    10     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block crc_well    15     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block crc_well    25     12  0.978  0.980     0.014  0.030 0.017  3.695   0.089
+   block crc_well   all     12  0.964  0.967     0.020  0.017 0.037  2.958   0.178
+   block   pooled     5     12  0.922  0.924     0.019 -0.026 0.083  2.339   0.376
+   block   pooled    10     12  0.927  0.929     0.021 -0.021 0.075  2.257   0.361
+   block   pooled    15     12  0.929  0.932     0.022 -0.018 0.068  2.259   0.354
+   block   pooled    25     12  0.931  0.934     0.023 -0.016 0.060  2.274   0.347
+   block   pooled   all     12  0.931  0.935     0.024 -0.015 0.058  2.279   0.345
+   block  wweight     5     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block  wweight    10     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block  wweight    15     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+   block  wweight    25     12  0.977  0.979     0.014  0.029 0.019  3.588   0.095
+   block  wweight   all     12  0.963  0.967     0.020  0.017 0.037  2.939   0.181
+randwell crc_well     5     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell crc_well    10     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell crc_well    15     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell crc_well    25     12  0.982  0.984     0.009  0.034 0.016  3.787   0.071
+randwell crc_well   all     12  0.970  0.973     0.011  0.023 0.034  2.940   0.166
+randwell   pooled     5     12  0.928  0.933     0.012 -0.017 0.064  2.313   0.402
+randwell   pooled    10     12  0.932  0.939     0.014 -0.011 0.061  2.260   0.379
+randwell   pooled    15     12  0.935  0.941     0.011 -0.009 0.062  2.239   0.371
+randwell   pooled    25     12  0.936  0.942     0.014 -0.008 0.058  2.184   0.369
+randwell   pooled   all     12  0.937  0.944     0.014 -0.006 0.056  2.190   0.365
+randwell  wweight     5     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell  wweight    10     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell  wweight    15     12  1.000  1.000     0.000  0.050 0.000 12.000   0.000
+randwell  wweight    25     12  0.981  0.983     0.009  0.033 0.016  3.712   0.077
+randwell  wweight   all     12  0.969  0.972     0.011  0.022 0.034  2.905   0.173

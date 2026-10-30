@@ -1,0 +1,13 @@
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+torch==2.11.0
+matplotlib==3.11.2
+tabulate==0.10.0
+python-docx==1.2.0
+pyarrow==26.0.0
+openpyxl==3.1.5
+lasio==0.32

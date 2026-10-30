@@ -1,0 +1,65 @@
+rows: 192  folds per family x scheme: [6]
+
+=== predictive quality (mean over 6 folds per scheme): penalty (higher=better), accuracy, macro-F1, logloss, ECE ===
+                     penalty    acc  macro_f1  logloss    ece
+scheme   family                                              
+block    extratrees   -0.732  0.724     0.396    0.863  0.096
+         lightgbm     -0.675  0.744     0.418    0.789  0.056
+         mlp          -0.894  0.661     0.310    1.731  0.219
+         xgb_sub      -0.672  0.744     0.444    0.777  0.052
+randwell extratrees   -0.659  0.755     0.457    0.788  0.103
+         lightgbm     -0.621  0.763     0.465    0.728  0.043
+         mlp          -0.795  0.699     0.358    1.355  0.172
+         xgb_sub      -0.620  0.764     0.458    0.723  0.039
+
+=== alpha=0.1: coverage averaged per test well (cov_w), set size, singleton, share of wells <0.8; mean over 6 folds, fold bootstrap 95% CI for cov_w ===
+  method   scheme     family  cov_w    lo    hi  size  single  wells<0.8
+crc_well    block extratrees  0.894 0.875 0.912 1.915   0.409      0.110
+crc_well    block   lightgbm  0.902 0.883 0.922 1.863   0.492      0.108
+crc_well    block        mlp  0.887 0.859 0.912 2.396   0.336      0.159
+crc_well    block    xgb_sub  0.900 0.885 0.915 1.817   0.493      0.100
+crc_well randwell extratrees  0.917 0.904 0.928 1.835   0.456      0.093
+crc_well randwell   lightgbm  0.917 0.909 0.924 1.777   0.523      0.078
+crc_well randwell        mlp  0.922 0.906 0.937 2.531   0.288      0.078
+crc_well randwell    xgb_sub  0.916 0.906 0.923 1.763   0.515      0.085
+  pooled    block extratrees  0.869 0.856 0.882 1.680   0.503      0.136
+  pooled    block   lightgbm  0.879 0.865 0.894 1.637   0.578      0.126
+  pooled    block        mlp  0.856 0.825 0.889 2.027   0.432      0.209
+  pooled    block    xgb_sub  0.874 0.865 0.881 1.591   0.584      0.155
+  pooled randwell extratrees  0.891 0.875 0.906 1.599   0.555      0.101
+  pooled randwell   lightgbm  0.888 0.878 0.898 1.544   0.619      0.101
+  pooled randwell        mlp  0.889 0.873 0.903 2.051   0.406      0.119
+  pooled randwell    xgb_sub  0.886 0.877 0.897 1.535   0.614      0.093
+
+=== alpha=0.05: coverage averaged per test well (cov_w), set size, singleton, share of wells <0.8; mean over 6 folds, fold bootstrap 95% CI for cov_w ===
+  method   scheme     family  cov_w    lo    hi  size  single  wells<0.8
+crc_well    block extratrees  0.971 0.965 0.976 3.107   0.134      0.016
+crc_well    block   lightgbm  0.968 0.960 0.977 2.882   0.205      0.016
+crc_well    block        mlp  0.958 0.935 0.974 4.520   0.091      0.035
+crc_well    block    xgb_sub  0.967 0.956 0.977 2.820   0.206      0.025
+crc_well randwell extratrees  0.974 0.969 0.980 2.917   0.187      0.023
+crc_well randwell   lightgbm  0.975 0.963 0.983 2.855   0.206      0.016
+crc_well randwell        mlp  0.971 0.961 0.982 4.419   0.080      0.036
+crc_well randwell    xgb_sub  0.975 0.965 0.982 2.813   0.201      0.016
+  pooled    block extratrees  0.936 0.927 0.945 2.368   0.270      0.054
+  pooled    block   lightgbm  0.935 0.924 0.947 2.251   0.368      0.074
+  pooled    block        mlp  0.913 0.887 0.938 2.883   0.246      0.102
+  pooled    block    xgb_sub  0.935 0.924 0.947 2.205   0.367      0.059
+  pooled randwell extratrees  0.946 0.934 0.957 2.226   0.333      0.049
+  pooled randwell   lightgbm  0.945 0.937 0.954 2.113   0.409      0.049
+  pooled randwell        mlp  0.942 0.928 0.954 2.975   0.208      0.054
+  pooled randwell    xgb_sub  0.944 0.936 0.952 2.089   0.401      0.049
+
+=== across all family x fold units: does a more accurate model give smaller sets? Spearman(accuracy, size) and (ECE, cov gap) ===
+alpha=0.1 pooled  : rho(acc,size)=-0.78 (p=0.000) | rho(ece, cov_w-nominal)=-0.19 (p=0.195) | n=48
+alpha=0.1 crc_well: rho(acc,size)=-0.72 (p=0.000) | rho(ece, cov_w-nominal)=-0.15 (p=0.315) | n=48
+alpha=0.05 pooled  : rho(acc,size)=-0.79 (p=0.000) | rho(ece, cov_w-nominal)=-0.28 (p=0.058) | n=48
+alpha=0.05 crc_well: rho(acc,size)=-0.64 (p=0.000) | rho(ece, cov_w-nominal)=-0.27 (p=0.062) | n=48
+
+=== within-fold (control for fold difficulty): mean over folds of (value - fold mean across families), alpha=0.1, pooled ===
+            acc_dev  penalty_dev  ece_dev  cov_w_dev  size_dev
+family                                                        
+extratrees    0.008        0.013    0.002      0.001    -0.068
+lightgbm      0.022        0.060   -0.048      0.004    -0.118
+mlp          -0.052       -0.136    0.098     -0.006     0.331
+xgb_sub       0.022        0.062   -0.052      0.001    -0.145

@@ -1,0 +1,6 @@
+__pycache__/
+*.npz
+*.parquet
+data/
+.venv/
+manuscript/

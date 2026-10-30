@@ -1,0 +1,109 @@
+files: 57 dirs: 2
+
+=== (A) calibration wells carrying tier-1 (m_t1 at >=1/5/20 samples) and test tier-1 samples, per fold (rep 0) ===
+  scheme  fold  n_cal_t1  m_t1_1  m_t1_5  m_t1_20  n_t1
+   block other        10       1       1        0 11112
+   block   q16       115       1       1        1  5379
+   block   q25      7649       5       5        3   115
+   block   q31     11716       6       6        4     0
+   block   q34     11112       3       3        2    15
+   block   q35      7093       3       3        2     0
+randwell    r0       755       5       5        3  4581
+randwell    r1       745       4       4        3    10
+randwell    r2        20       1       1        1   122
+randwell    r3      4721       4       4        3    75
+randwell    r4      4586       2       2        1 11681
+randwell    r5      4197       2       2        2   152
+share of block folds (all reps) with m_t1_5 >= 10: 0.0 ; max m_t1_5 over all folds: 7
+
+=== (B,C,D) tier-1 miss rate (pooled over test tier-1 samples; folds with tier-1 only) and review fraction (all samples), 95% CI fold bootstrap ===
+
+--- block ---
+                       rule  folds_with_t1  n_t1  miss  miss_lo  miss_hi  review  rev_lo  rev_hi
+            fixed_tau=0.005             19 71993 0.215    0.013    0.426   0.021   0.013   0.030
+             fixed_tau=0.01             19 71993 0.382    0.077    0.631   0.012   0.006   0.020
+             fixed_tau=0.02             19 71993 0.496    0.198    0.734   0.009   0.004   0.016
+             fixed_tau=0.05             19 71993 0.577    0.285    0.823   0.007   0.003   0.013
+              fixed_tau=0.1             19 71993 0.655    0.339    0.876   0.006   0.002   0.011
+              fixed_tau=0.2             19 71993 0.683    0.377    0.906   0.005   0.001   0.010
+              fixed_tau=0.3             19 71993 0.730    0.443    0.929   0.004   0.001   0.009
+              fixed_tau=0.5             19 71993 0.774    0.508    0.947   0.003   0.001   0.007
+                epen_rho0.3             19 71993 0.111    0.019    0.265   0.346   0.311   0.380
+     epen_rho0.3 OR s>=0.01             19 71993 0.022    0.001    0.061   0.348   0.313   0.382
+     epen_rho0.3 OR s>=0.05             19 71993 0.042    0.002    0.104   0.347   0.313   0.382
+          random_review=0.1             19 71993 0.898    0.896    0.899   0.101   0.101   0.101
+          random_review=0.3             19 71993 0.696    0.695    0.698   0.300   0.300   0.300
+          random_review=0.5             19 71993 0.498    0.497    0.498   0.500   0.500   0.500
+       pooledcal_delta=0.05             19 71993 0.414    0.170    0.636   0.094   0.009   0.235
+        pooledcal_delta=0.1             19 71993 0.431    0.195    0.662   0.051   0.005   0.143
+        pooledcal_delta=0.2             19 71993 0.510    0.250    0.748   0.035   0.004   0.094
+crc_unconditional_rho=0.005             19 71993 0.000    0.000    0.000   1.000   1.000   1.000
+ crc_unconditional_rho=0.01             19 71993 0.000    0.000    0.000   1.000   1.000   1.000
+ crc_unconditional_rho=0.03             19 71993 0.568    0.337    0.814   0.010   0.003   0.018
+ crc_unconditional_rho=0.05             19 71993 0.758    0.429    0.998   0.004   0.000   0.011
+
+--- randwell ---
+                       rule  folds_with_t1  n_t1  miss  miss_lo  miss_hi  review  rev_lo  rev_hi
+            fixed_tau=0.005             26 78519 0.242    0.060    0.405   0.053   0.017   0.107
+             fixed_tau=0.01             26 78519 0.427    0.131    0.633   0.016   0.008   0.027
+             fixed_tau=0.02             26 78519 0.493    0.158    0.724   0.009   0.005   0.013
+             fixed_tau=0.05             26 78519 0.546    0.187    0.773   0.007   0.004   0.011
+              fixed_tau=0.1             26 78519 0.594    0.292    0.810   0.006   0.003   0.009
+              fixed_tau=0.2             26 78519 0.734    0.452    0.896   0.004   0.002   0.007
+              fixed_tau=0.3             26 78519 0.752    0.507    0.913   0.003   0.001   0.006
+              fixed_tau=0.5             26 78519 0.816    0.601    0.940   0.002   0.001   0.005
+                epen_rho0.3             26 78519 0.078    0.028    0.139   0.331   0.310   0.352
+     epen_rho0.3 OR s>=0.01             26 78519 0.039    0.002    0.088   0.332   0.311   0.353
+     epen_rho0.3 OR s>=0.05             26 78519 0.049    0.006    0.103   0.331   0.310   0.353
+          random_review=0.1             26 78519 0.899    0.897    0.900   0.101   0.101   0.101
+          random_review=0.3             26 78519 0.700    0.697    0.703   0.300   0.300   0.301
+          random_review=0.5             26 78519 0.499    0.496    0.501   0.500   0.499   0.500
+       pooledcal_delta=0.05             26 78519 0.092    0.015    0.268   0.068   0.010   0.161
+        pooledcal_delta=0.1             26 78519 0.303    0.033    0.602   0.049   0.007   0.128
+        pooledcal_delta=0.2             26 78519 0.348    0.064    0.646   0.048   0.006   0.128
+crc_unconditional_rho=0.005             26 78519 0.000    0.000    0.000   1.000   1.000   1.000
+ crc_unconditional_rho=0.01             26 78519 0.000    0.000    0.000   1.000   1.000   1.000
+ crc_unconditional_rho=0.03             26 78519 0.564    0.247    0.865   0.045   0.003   0.124
+ crc_unconditional_rho=0.05             26 78519 0.988    0.968    0.997   0.038   0.000   0.121
+
+=== per-class miss rate, block, pooled over test samples ===
+fixed_tau=0.02 {88000: (np.float64(0.538), 63158), 86000: (np.float64(0.17), 8320), 93000: (np.float64(0.526), 515)}
+fixed_tau=0.05 {88000: (np.float64(0.615), 63158), 86000: (np.float64(0.281), 8320), 93000: (np.float64(0.6), 515)}
+fixed_tau=0.1 {88000: (np.float64(0.691), 63158), 86000: (np.float64(0.379), 8320), 93000: (np.float64(0.75), 515)}
+epen_rho0.3 {88000: (np.float64(0.104), 63158), 86000: (np.float64(0.161), 8320), 93000: (np.float64(0.2), 515)}
+pooledcal_delta=0.1 {88000: (np.float64(0.44), 63158), 86000: (np.float64(0.353), 8320), 93000: (np.float64(0.643), 515)}
+pooledcal_delta=0.2 {88000: (np.float64(0.518), 63158), 86000: (np.float64(0.445), 8320), 93000: (np.float64(0.67), 515)}
+
+=== per-(test well, tier-1 present >=20 samples) miss rate; share of wells with miss rate > 0.2, block ===
+fixed_tau=0.02           wells=8 mean miss 0.337  share>0.2: 0.62  share>0.5: 0.25
+fixed_tau=0.05           wells=8 mean miss 0.464  share>0.2: 0.75  share>0.5: 0.50
+fixed_tau=0.1            wells=8 mean miss 0.582  share>0.2: 0.88  share>0.5: 0.50
+epen_rho0.3              wells=8 mean miss 0.154  share>0.2: 0.50  share>0.5: 0.00
+pooledcal_delta=0.1      wells=8 mean miss 0.466  share>0.2: 0.88  share>0.5: 0.38
+pooledcal_delta=0.2      wells=8 mean miss 0.586  share>0.2: 0.88  share>0.5: 0.88
+
+=== calibrated tau and miss on test, per block fold (rep 0, delta=0.1) ===
+ fold   tau  n_cal_t1  m_t1_5  n_t1  miss  review      n  miss_rate  review_frac
+other 0.000        10       1 11112     1  198817 314212      0.000        0.633
+  q16 0.030       115       1  5379    32    6894 160292      0.006        0.043
+  q25 0.374      7649       5   115    32      86 271976      0.278        0.000
+  q31 0.026     11716       6     0     0     108 172291      0.000        0.001
+  q34 0.051     11112       3    15    15       0 274848      1.000        0.000
+  q35 0.620      7093       3     0     0       0 236075      0.000        0.000
+
+=== CRC unconditional (B=1): feasibility; tau=0 means 'review nothing is already within bound' (tau>0 => review something) ===
+                        tau_mean feasible
+scheme   delta                           
+block    crc_rho=0.005    0.0000      0.0
+         crc_rho=0.01     0.0000      0.0
+         crc_rho=0.03     0.3599      1.0
+         crc_rho=0.05     0.8166      1.0
+randwell crc_rho=0.005    0.0000      0.0
+         crc_rho=0.01     0.0000      0.0
+         crc_rho=0.03     0.4107      1.0
+         crc_rho=0.05     0.8582      1.0
+
+=== per-fold miss rate / review fraction (block, rep 0), tier-1 test samples per fold ===
+fixed_tau=0.01 {'other': (11112, 0.01, 0.037), 'q16': (5379, 0.003, 0.052), 'q25': (115, 0.052, 0.001), 'q31': (0, 0.0, 0.012), 'q34': (15, 1.0, 0.0), 'q35': (0, 0.0, 0.001)}
+epen_rho0.3 {'other': (11112, 0.013, 0.369), 'q16': (5379, 0.038, 0.345), 'q25': (115, 0.0, 0.366), 'q31': (0, 0.0, 0.442), 'q34': (15, 0.467, 0.291), 'q35': (0, 0.0, 0.366)}
+epen_rho0.3 OR s>=0.01 {'other': (11112, 0.001, 0.369), 'q16': (5379, 0.001, 0.348), 'q25': (115, 0.0, 0.366), 'q31': (0, 0.0, 0.444), 'q34': (15, 0.467, 0.291), 'q35': (0, 0.0, 0.366)}

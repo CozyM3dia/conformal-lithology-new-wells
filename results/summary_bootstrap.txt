@@ -1,0 +1,166 @@
+processed 6/24
+processed 12/24
+processed 18/24
+processed 24/24
+
+=== OVERALL well-averaged coverage with well-level bootstrap 95% CI (MIN_N_CAL=20) ===
+ alpha      method                          scheme  wells    cov  ci_lo  ci_hi  size  single  share_wells<0.8
+  0.10  lac_pooled                           block    118  0.872  0.850  0.891 1.675   0.564            0.161
+  0.10  lac_pooled                        randwell    118  0.887  0.865  0.906 1.612   0.575            0.110
+  0.10  lac_pooled block-randwell (paired by well)    118 -0.015 -0.026 -0.005   NaN     NaN              NaN
+  0.10    crc_well                           block    118  0.900  0.881  0.918 1.911   0.466            0.127
+  0.10    crc_well                        randwell    118  0.914  0.893  0.931 1.825   0.483            0.085
+  0.10    crc_well block-randwell (paired by well)    118 -0.013 -0.024 -0.005   NaN     NaN              NaN
+  0.10 mond_pooled                           block    118  0.878  0.861  0.893 2.640   0.226            0.127
+  0.10 mond_pooled                        randwell    118  0.884  0.870  0.897 2.488   0.270            0.110
+  0.10 mond_pooled block-randwell (paired by well)    118 -0.007 -0.016  0.003   NaN     NaN              NaN
+  0.10 mond_crc_fb                           block    118  0.912  0.894  0.927 2.879   0.189            0.076
+  0.10 mond_crc_fb                        randwell    118  0.914  0.898  0.926 2.656   0.223            0.068
+  0.10 mond_crc_fb block-randwell (paired by well)    118 -0.002 -0.011  0.007   NaN     NaN              NaN
+  0.05  lac_pooled                           block    118  0.934  0.917  0.949 2.291   0.340            0.076
+  0.05  lac_pooled                        randwell    118  0.944  0.929  0.957 2.240   0.345            0.068
+  0.05  lac_pooled block-randwell (paired by well)    118 -0.010 -0.017 -0.003   NaN     NaN              NaN
+  0.05    crc_well                           block    118  0.967  0.956  0.977 2.982   0.170            0.034
+  0.05    crc_well                        randwell    118  0.973  0.963  0.982 2.977   0.161            0.017
+  0.05    crc_well block-randwell (paired by well)    118 -0.006 -0.015  0.001   NaN     NaN              NaN
+  0.05 mond_pooled                           block    118  0.935  0.922  0.947 3.447   0.130            0.034
+  0.05 mond_pooled                        randwell    118  0.938  0.928  0.946 3.194   0.163            0.034
+  0.05 mond_pooled block-randwell (paired by well)    118 -0.002 -0.011  0.005   NaN     NaN              NaN
+  0.05 mond_crc_fb                           block    118  0.969  0.959  0.977 3.705   0.070            0.025
+  0.05 mond_crc_fb                        randwell    118  0.966  0.955  0.974 3.363   0.110            0.017
+  0.05 mond_crc_fb block-randwell (paired by well)    118  0.003 -0.003  0.009   NaN     NaN              NaN
+
+=== PER CLASS well-averaged coverage with well-level bootstrap CI; method mond_crc_fb vs lac_pooled; alpha=0.1; MIN_N_TEST=20; MIN_N_CAL=20 ===
+     method  class                  scheme  wells    cov  ci_lo  ci_hi
+ lac_pooled  30000                   block    118  0.880  0.848  0.907
+ lac_pooled  30000                randwell    118  0.873  0.839  0.901
+ lac_pooled  30000 block-randwell (paired)    118  0.007 -0.003  0.018
+ lac_pooled  65000                   block    118  0.988  0.981  0.992
+ lac_pooled  65000                randwell    118  0.988  0.984  0.991
+ lac_pooled  65000 block-randwell (paired)    118 -0.000 -0.004  0.003
+ lac_pooled  65030                   block    117  0.568  0.523  0.616
+ lac_pooled  65030                randwell    117  0.624  0.575  0.673
+ lac_pooled  65030 block-randwell (paired)    117 -0.056 -0.103 -0.008
+ lac_pooled  70000                   block    111  0.733  0.695  0.772
+ lac_pooled  70000                randwell    111  0.753  0.717  0.788
+ lac_pooled  70000 block-randwell (paired)    111 -0.020 -0.039 -0.002
+ lac_pooled  70032                   block     13  0.438  0.266  0.631
+ lac_pooled  70032                randwell     13  0.167  0.040  0.333
+ lac_pooled  70032 block-randwell (paired)     13  0.272  0.137  0.411
+ lac_pooled  74000                   block     31  0.034  0.017  0.055
+ lac_pooled  74000                randwell     31  0.072  0.034  0.117
+ lac_pooled  74000 block-randwell (paired)     31 -0.039 -0.091  0.008
+ lac_pooled  80000                   block     90  0.452  0.384  0.517
+ lac_pooled  80000                randwell     90  0.526  0.454  0.597
+ lac_pooled  80000 block-randwell (paired)     90 -0.074 -0.127 -0.021
+ lac_pooled  86000                   block      7  0.602  0.424  0.790
+ lac_pooled  86000                randwell      7  0.581  0.312  0.855
+ lac_pooled  86000 block-randwell (paired)      7  0.021 -0.111  0.153
+ lac_pooled  88000                   block      4  0.256  0.043  0.502
+ lac_pooled  88000                randwell      4  0.121  0.000  0.362
+ lac_pooled  88000 block-randwell (paired)      4  0.135  0.022  0.314
+ lac_pooled  90000                   block     47  0.841  0.791  0.885
+ lac_pooled  90000                randwell     47  0.843  0.791  0.889
+ lac_pooled  90000 block-randwell (paired)     47 -0.002 -0.019  0.016
+ lac_pooled  93000                   block      1  0.000    NaN    NaN
+ lac_pooled  93000                randwell      1  0.000    NaN    NaN
+ lac_pooled  99000                   block     67  0.795  0.721  0.862
+ lac_pooled  99000                randwell     67  0.866  0.819  0.911
+ lac_pooled  99000 block-randwell (paired)     67 -0.071 -0.131 -0.014
+mond_crc_fb  30000                   block    118  0.919  0.892  0.943
+mond_crc_fb  30000                randwell    118  0.912  0.885  0.936
+mond_crc_fb  30000 block-randwell (paired)    118  0.007 -0.001  0.016
+mond_crc_fb  65000                   block    118  0.926  0.909  0.940
+mond_crc_fb  65000                randwell    118  0.925  0.911  0.937
+mond_crc_fb  65000 block-randwell (paired)    118  0.001 -0.010  0.013
+mond_crc_fb  65030                   block    117  0.906  0.877  0.931
+mond_crc_fb  65030                randwell    117  0.918  0.894  0.938
+mond_crc_fb  65030 block-randwell (paired)    117 -0.012 -0.029  0.005
+mond_crc_fb  70000                   block    111  0.922  0.903  0.941
+mond_crc_fb  70000                randwell    111  0.922  0.903  0.939
+mond_crc_fb  70000 block-randwell (paired)    111 -0.001 -0.009  0.008
+mond_crc_fb  70032                   block     13  0.459  0.287  0.637
+mond_crc_fb  70032                randwell     13  0.209  0.069  0.375
+mond_crc_fb  70032 block-randwell (paired)     13  0.250  0.128  0.380
+mond_crc_fb  74000                   block     31  0.550  0.443  0.650
+mond_crc_fb  74000                randwell     31  0.433  0.339  0.530
+mond_crc_fb  74000 block-randwell (paired)     31  0.118 -0.008  0.249
+mond_crc_fb  80000                   block     90  0.878  0.826  0.924
+mond_crc_fb  80000                randwell     90  0.937  0.906  0.963
+mond_crc_fb  80000 block-randwell (paired)     90 -0.059 -0.091 -0.031
+mond_crc_fb  86000                   block      7  0.646  0.493  0.814
+mond_crc_fb  86000                randwell      7  0.610  0.338  0.857
+mond_crc_fb  86000 block-randwell (paired)      7  0.036 -0.089  0.166
+mond_crc_fb  88000                   block      4  0.295  0.102  0.471
+mond_crc_fb  88000                randwell      4  0.122  0.000  0.367
+mond_crc_fb  88000 block-randwell (paired)      4  0.173  0.023  0.322
+mond_crc_fb  90000                   block     47  0.953  0.909  0.986
+mond_crc_fb  90000                randwell     47  0.969  0.940  0.987
+mond_crc_fb  90000 block-randwell (paired)     47 -0.015 -0.038  0.003
+mond_crc_fb  93000                   block      1  0.000    NaN    NaN
+mond_crc_fb  93000                randwell      1  0.000    NaN    NaN
+mond_crc_fb  99000                   block     67  0.925  0.889  0.957
+mond_crc_fb  99000                randwell     67  0.951  0.925  0.973
+mond_crc_fb  99000 block-randwell (paired)     67 -0.026 -0.050 -0.006
+
+=== SENSITIVITY to MIN_N_CAL (mond_crc_fb, alpha=0.1, block+randwell pooled); infeasible = m_k <= 9 ===
+mean m_k per class:
+ min_cal   5     20    50    100   200
+cls                                  
+30000    34.5  34.5  34.5  34.0  32.8
+65000    34.5  34.5  34.5  34.5  34.2
+65030    34.3  34.3  33.5  32.7  31.2
+70000    33.5  32.8  30.9  28.2  24.7
+70032     4.4   4.2   4.0   4.0   3.7
+74000    13.1   9.2   5.1   2.2   0.3
+80000    27.0  26.9  23.7  19.2  14.6
+86000     2.9   2.0   2.0   1.7   1.2
+88000     1.3   1.3   0.9   0.9   0.9
+90000    18.1  13.0   8.2   3.4   1.5
+93000     0.3   0.3   0.3   0.3   0.0
+99000    19.1  19.1  18.2  15.4   9.4
+
+overall:
+  min_cal   scheme  cov_w  size  single  share_pairs<0.8
+       5    block  0.913 3.149   0.151            0.133
+       5 randwell  0.915 2.969   0.191            0.126
+      20    block  0.912 2.879   0.189            0.153
+      20 randwell  0.914 2.656   0.223            0.153
+      50    block  0.912 2.465   0.229            0.180
+      50 randwell  0.913 2.388   0.261            0.177
+     100    block  0.913 2.509   0.213            0.176
+     100 randwell  0.913 2.389   0.250            0.176
+     200    block  0.912 2.573   0.203            0.182
+     200 randwell  0.912 2.322   0.256            0.203
+
+per-class coverage (block) by MIN_N_CAL:
+         5      20     50     100    200
+cls                                     
+30000  0.919  0.919  0.919  0.918  0.919
+65000  0.926  0.926  0.926  0.926  0.926
+65030  0.906  0.906  0.904  0.909  0.912
+70000  0.921  0.922  0.925  0.918  0.913
+70032  0.459  0.459  0.459  0.459  0.459
+74000  0.970  0.550  0.069  0.069  0.069
+80000  0.881  0.878  0.885  0.915  0.885
+86000  0.646  0.646  0.646  0.646  0.646
+88000  0.295  0.295  0.295  0.295  0.295
+90000  0.963  0.953  0.889  0.871  0.871
+93000  0.000  0.000  0.000  0.000  0.000
+99000  0.925  0.925  0.939  0.958  0.931
+
+=== SENSITIVITY to MIN_N_TEST (mond_crc_fb, alpha=0.1, MIN_N_CAL=20, block): class coverage over pairs with n>=T ===
+        T>=5  pairs T>=5  T>=20  pairs T>=20  T>=50  pairs T>=50  T>=100  pairs T>=100
+cls                                                                                   
+30000  0.919         236  0.919          236  0.919          236   0.920           234
+65000  0.926         236  0.926          236  0.926          236   0.926           236
+65030  0.906         234  0.906          234  0.908          228   0.905           222
+70000  0.922         228  0.922          222  0.924          210   0.925           192
+70032  0.436          28  0.459           26  0.497           24   0.497            24
+74000  0.538          90  0.550           62  0.552           34   0.599            14
+80000  0.868         182  0.878          180  0.896          160   0.901           132
+86000  0.535          20  0.646           14  0.646           14   0.693            12
+88000  0.295           8  0.295            8  0.393            6   0.393             6
+90000  0.917         126  0.953           94  0.932           62   0.865            24
+93000  0.000           2  0.000            2  0.000            2   0.000             2
+99000  0.925         134  0.925          134  0.922          128   0.919           110

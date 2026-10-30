@@ -1,0 +1,52 @@
+C:\Kuliah\Jurnal Pak Bagus\Jurnal 3\code\07_summarize.py:39: Pandas4Warning: Setting a new column on a DataFrame with a MultiIndex using a key that is not a full-length tuple is deprecated and will raise in a future version. Use a full-length tuple key instead.
+  tt.insert(0, "n_block", t.xs(("LAC", "block"), level=("method", "scheme"))["n"].astype(int))
+=== fold-level coverage (mean over folds x reps), size, singleton, penalty ===
+                         folds  cov_mean  cov_sd  cov_min   size  single  empty  penalty  nominal    gap
+alpha method   scheme                                                                                   
+0.05  LAC      block        12     0.927   0.030    0.876  2.076   0.414    0.0   -0.679     0.95 -0.023
+               randwell     12     0.939   0.027    0.905  2.197   0.378    0.0   -0.629     0.95 -0.011
+      Mondrian block        12     0.925   0.017    0.901  3.000   0.184    0.0   -0.679     0.95 -0.025
+               randwell     12     0.929   0.022    0.888  2.991   0.174    0.0   -0.629     0.95 -0.021
+0.10  LAC      block        12     0.867   0.035    0.828  1.567   0.617    0.0   -0.679     0.90 -0.033
+               randwell     12     0.879   0.040    0.833  1.538   0.629    0.0   -0.629     0.90 -0.021
+      Mondrian block        12     0.863   0.032    0.819  2.323   0.287    0.0   -0.679     0.90 -0.037
+               randwell     12     0.873   0.032    0.823  2.279   0.289    0.0   -0.629     0.90 -0.027
+
+=== block minus randwell (fold means), bootstrap 95% CI ===
+alpha=0.05 LAC      diff=-0.012  CI=[-0.035,+0.011]
+alpha=0.05 Mondrian diff=-0.003  CI=[-0.018,+0.013]
+alpha=0.1 LAC      diff=-0.012  CI=[-0.041,+0.017]
+alpha=0.1 Mondrian diff=-0.010  CI=[-0.034,+0.016]
+
+=== per-fold block (rep-mean) LAC alpha=0.1 ===
+         cov   size  penalty  n_wells
+fold                                 
+other  0.841  1.316   -0.669     21.0
+q16    0.899  1.781   -0.653     17.0
+q25    0.840  1.214   -0.598     21.0
+q31    0.892  1.862   -0.767     16.0
+q34    0.831  1.426   -0.697     22.0
+q35    0.900  1.803   -0.688     21.0
+
+=== per-class coverage, alpha=0.1, pooled by n ===
+method  n_block    LAC          Mondrian         
+scheme           block randwell    block randwell
+cls                                              
+65000   1753210  0.979    0.984    0.879    0.876
+30000    414060  0.872    0.883    0.884    0.887
+65030    360592  0.500    0.560    0.811    0.826
+70000    138984  0.814    0.836    0.885    0.874
+80000     82062  0.365    0.632    0.758    0.909
+99000     34862  0.701    0.845    0.862    0.887
+88000     29422  0.484    0.192    0.484    0.781
+70032     28086  0.473    0.287    0.739    0.753
+90000      9508  0.792    0.791    0.816    0.865
+74000      4782  0.054    0.072    0.823    0.871
+86000      3614  0.708    0.752    0.708    0.755
+93000       206  0.000    0.000    0.000    0.000
+
+=== per-well coverage, alpha=0.1 ===
+LAC      block    wells-evals=236 p5=0.59 p10=0.73 p25=0.84 med=0.90  frac<0.8=0.15  frac<0.5=0.03
+LAC      randwell wells-evals=236 p5=0.63 p10=0.77 p25=0.86 med=0.92  frac<0.8=0.15  frac<0.5=0.03
+Mondrian block    wells-evals=236 p5=0.66 p10=0.75 p25=0.83 med=0.90  frac<0.8=0.15  frac<0.5=0.01
+Mondrian randwell wells-evals=236 p5=0.71 p10=0.75 p25=0.83 med=0.89  frac<0.8=0.19  frac<0.5=0.01

@@ -1,0 +1,32 @@
+processed 16/16
+
+=== overall well-averaged coverage and mean set size, alpha=0.1 ===
+                        cov                                        size                                   
+method             crc_well lac_pooled mond_crc_fb mond_pooled crc_well lac_pooled mond_crc_fb mond_pooled
+map       scheme                                                                                          
+M3_fine20 block       0.886      0.869       0.870       0.868    5.066      4.707        5.76       7.118
+          randwell    0.905      0.893       0.892       0.882    4.690      4.390        5.51       6.690
+
+=== M3_fine20 (block, alpha=0.1): class coverage over (test well, class) pairs ===
+                 lac_pooled  crc_well  mond_pooled  mond_crc_fb  pairs     m_k  lt80_mond_crc_fb
+cls                                                                                             
+Silt                  0.985     0.989        0.890        0.916    216  66.375             0.125
+ShalySilt             0.983     0.988        0.885        0.901    213  65.250             0.150
+SiltySand             0.902     0.919        0.886        0.877    190  59.000             0.195
+Shale                 0.864     0.889        0.916        0.875    175  53.875             0.183
+Marlstone             0.928     0.946        0.799        0.892    169  51.750             0.166
+CrossBeddedSand       0.872     0.892        0.933        0.939    131  39.500             0.076
+SandyLimestone        0.752     0.775        0.909        0.912    128  37.875             0.125
+Extrusive             0.764     0.785        0.844        0.873    114  35.875             0.175
+ShalySandstone        0.683     0.737        0.887        0.897    113  35.750             0.177
+Sand                  0.775     0.806        0.902        0.903    110  33.625             0.136
+ArgillLimestone       0.778     0.795        0.876        0.889    100  31.500             0.180
+Limestone             0.775     0.787        0.785        0.908     84  26.625             0.131
+Coal                  0.904     0.911        0.924        0.944     40  10.625             0.100
+Chalk                 0.309     0.325        0.915        0.325     22   7.500             0.727
+CalcSandstone         0.273     0.279        0.838        0.279     18   6.125             0.778
+Anhydrite             0.841     0.853        0.692        0.853     12   4.000             0.417
+Gypsum                0.004     0.005        0.836        0.005     10   3.500             1.000
+Dolomite              0.000     0.000        0.251        0.000      8   2.375             1.000
+Halite                0.708     0.754        0.710        0.754      6   1.625             0.333
+Conglomerate          0.000     0.000        0.417        0.000      3   1.250             1.000

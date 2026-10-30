@@ -1,0 +1,106 @@
+files: 60
+processed 10/60
+processed 20/60
+processed 30/60
+processed 40/60
+processed 50/60
+processed 60/60
+reps: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+
+=== per-rep well-averaged coverage (every test well once per rep/scheme) ===
+rep                             0      1      2      3      4   mean  sd_rep    min    max
+alpha scheme   method                                                                     
+0.05  block    crc_well     0.966  0.968  0.958  0.976  0.973  0.968  0.0069  0.958  0.976
+               mond_crc_fb  0.975  0.963  0.961  0.973  0.968  0.968  0.0061  0.961  0.975
+               mond_pooled  0.940  0.931  0.934  0.948  0.936  0.938  0.0066  0.931  0.948
+               pooled       0.932  0.936  0.926  0.949  0.945  0.938  0.0094  0.926  0.949
+      randwell crc_well     0.975  0.972  0.975  0.990  0.969  0.976  0.0081  0.969  0.990
+               mond_crc_fb  0.968  0.964  0.964  0.987  0.968  0.970  0.0096  0.964  0.987
+               mond_pooled  0.940  0.935  0.937  0.969  0.939  0.944  0.0141  0.935  0.969
+               pooled       0.944  0.944  0.945  0.973  0.945  0.950  0.0128  0.944  0.973
+0.10  block    crc_well     0.899  0.901  0.896  0.919  0.917  0.906  0.0108  0.896  0.919
+               mond_crc_fb  0.919  0.906  0.909  0.929  0.911  0.915  0.0093  0.906  0.929
+               mond_pooled  0.883  0.872  0.882  0.903  0.883  0.885  0.0113  0.872  0.903
+               pooled       0.873  0.870  0.870  0.897  0.891  0.880  0.0128  0.870  0.897
+      randwell crc_well     0.915  0.912  0.921  0.952  0.920  0.924  0.0161  0.912  0.952
+               mond_crc_fb  0.919  0.909  0.912  0.959  0.921  0.924  0.0202  0.909  0.959
+               mond_pooled  0.888  0.880  0.884  0.937  0.886  0.895  0.0237  0.880  0.937
+               pooled       0.886  0.888  0.898  0.934  0.896  0.900  0.0195  0.886  0.934
+
+=== set size / singleton by rep-mean (mean over reps and folds) ===
+                             size  single
+alpha scheme   method                    
+0.05  block    crc_well     3.458   0.165
+               mond_crc_fb  4.094   0.072
+               mond_pooled  3.712   0.130
+               pooled       2.662   0.323
+      randwell crc_well     3.510   0.160
+               mond_crc_fb  3.921   0.107
+               mond_pooled  3.813   0.154
+               pooled       2.844   0.337
+0.10  block    crc_well     2.255   0.450
+               mond_crc_fb  3.145   0.188
+               mond_pooled  2.954   0.228
+               pooled       2.047   0.534
+      randwell crc_well     2.494   0.462
+               mond_crc_fb  3.358   0.192
+               mond_pooled  3.155   0.251
+               pooled       2.298   0.545
+
+=== well-level bootstrap CI (118 wells resampled; each well averaged over reps), 95% ===
+alpha=0.05 block    crc_well     0.968 [0.958, 0.977]
+alpha=0.05 block    mond_crc_fb  0.968 [0.958, 0.976]
+alpha=0.05 block    mond_pooled  0.938 [0.926, 0.947]
+alpha=0.05 block    pooled       0.938 [0.922, 0.951]
+alpha=0.05 randwell crc_well     0.976 [0.968, 0.983]
+alpha=0.05 randwell mond_crc_fb  0.970 [0.962, 0.977]
+alpha=0.05 randwell mond_pooled  0.944 [0.936, 0.951]
+alpha=0.05 randwell pooled       0.950 [0.938, 0.961]
+alpha=0.1 block    crc_well     0.906 [0.888, 0.923]
+alpha=0.1 block    mond_crc_fb  0.915 [0.900, 0.927]
+alpha=0.1 block    mond_pooled  0.885 [0.869, 0.899]
+alpha=0.1 block    pooled       0.880 [0.860, 0.898]
+alpha=0.1 randwell crc_well     0.924 [0.908, 0.937]
+alpha=0.1 randwell mond_crc_fb  0.924 [0.912, 0.935]
+alpha=0.1 randwell mond_pooled  0.895 [0.884, 0.906]
+alpha=0.1 randwell pooled       0.900 [0.882, 0.916]
+
+--- block minus randwell, paired by well (same bootstrap indices) ---
+alpha=0.1 pooled       -0.020 [-0.030, -0.011]
+alpha=0.1 crc_well     -0.018 [-0.027, -0.010]
+alpha=0.1 mond_pooled  -0.010 [-0.019, -0.002]
+alpha=0.1 mond_crc_fb  -0.009 [-0.018, -0.002]
+alpha=0.05 pooled       -0.013 [-0.021, -0.006]
+alpha=0.05 crc_well     -0.008 [-0.015, -0.002]
+alpha=0.05 mond_pooled  -0.006 [-0.013, +0.000]
+alpha=0.05 mond_crc_fb  -0.002 [-0.008, +0.002]
+
+=== per-rep block-minus-randwell (well-averaged), alpha=0.1 ===
+pooled       [-0.013 -0.018 -0.028 -0.037 -0.005] mean -0.020 sd 0.013
+crc_well     [-0.016 -0.011 -0.025 -0.033 -0.003] mean -0.018 sd 0.012
+mond_pooled  [-0.005 -0.008 -0.002 -0.034 -0.003] mean -0.010 sd 0.013
+mond_crc_fb  [ 0.    -0.003 -0.003 -0.03  -0.01 ] mean -0.009 sd 0.012
+
+=== per-rep two-stage bootstrap of block cov (wells within rep), alpha=0.1 ===
+pooled    rep0: 0.873 [0.851, 0.892]  (CI contains 0.90: False)
+pooled    rep1: 0.870 [0.847, 0.892]  (CI contains 0.90: False)
+pooled    rep2: 0.870 [0.844, 0.893]  (CI contains 0.90: False)
+pooled    rep3: 0.897 [0.878, 0.916]  (CI contains 0.90: True)
+pooled    rep4: 0.891 [0.868, 0.911]  (CI contains 0.90: True)
+crc_well  rep0: 0.899 [0.879, 0.917]  (CI contains 0.90: True)
+crc_well  rep1: 0.901 [0.879, 0.920]  (CI contains 0.90: True)
+crc_well  rep2: 0.896 [0.873, 0.916]  (CI contains 0.90: True)
+crc_well  rep3: 0.919 [0.900, 0.935]  (CI contains 0.90: True)
+crc_well  rep4: 0.917 [0.897, 0.936]  (CI contains 0.90: True)
+
+=== class-wise pair coverage (block, alpha=0.1): per rep ===
+rep                    0      1      2      3      4   mean  sd_rep
+cls   method                                                       
+65030 mond_crc_fb  0.907  0.906  0.911  0.928  0.920  0.914   0.009
+      pooled       0.556  0.580  0.639  0.658  0.639  0.614   0.044
+80000 mond_crc_fb  0.877  0.879  0.904  0.848  0.883  0.878   0.020
+      pooled       0.434  0.469  0.508  0.533  0.519  0.493   0.040
+90000 mond_crc_fb  0.953  0.954  0.946  0.932  0.940  0.945   0.009
+      pooled       0.830  0.853  0.842  0.866  0.864  0.851   0.015
+99000 mond_crc_fb  0.919  0.931  0.895  0.943  0.858  0.909   0.034
+      pooled       0.782  0.807  0.758  0.772  0.816  0.787   0.024
