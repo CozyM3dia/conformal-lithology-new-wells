@@ -35,7 +35,7 @@ Python 3.12+ with the packages in `requirements.txt` (XGBoost used on a CUDA GPU
 
 ## Known limitations of this release
 
-* Randomised folds and one XGBoost fold of repetition 3 (`randwell_3_r5`) remain a degenerate fit (cause not established; class weights without an upper cap are the suspected reason).
+* One fold of repetition 3 (`randwell_3_r5`) remains a degenerate XGBoost fit (cause not established; class weights without an upper cap are the suspected reason).
 * The 36-to-16 GeoLink class mapping and the choice of tier-1 classes have not been validated by a geologist.
 * Absolute paths and a Windows/CUDA setup; scripts are research code, not a package.
 
