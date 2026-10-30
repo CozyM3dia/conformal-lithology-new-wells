@@ -31,7 +31,7 @@ Python 3.12+ with the packages in `requirements.txt` (XGBoost used on a CUDA GPU
 2. `08_calib_variants.py`, `09_class_wise.py`, `10_bootstrap.py`, `11_riskcontrol.py`, `12_families.py`, `26_seed_analysis.py fix`.
 3. GeoLink: `20_geolink_parse.py`, `21_geolink_run.py`, `22_geolink_analysis.py`, `28_geolink_altmap.py`, `29_geolink_fine_run.py`, `35_geolink_tier1.py`.
 4. Tier-1 escalation: `27_tier1_escalation.py all fix`.
-5. Manuscript assets: `39_make_figures_tables.py`, then `40_build_manuscript.py` and `41_check_manuscript.py` (checks the typed numbers against the result files).
+5. Manuscript assets: `39_make_figures_tables.py`, then `40_build_manuscript.py` and `41_check_manuscript.py` (these two need the manuscript template, which is not included; `41_` shows how typed numbers were checked against the result files).
 
 ## Known limitations of this release
 
